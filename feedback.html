@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Portal - Submit Feedback</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <header>
+        <h1>Submit Feedback</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="grades.html">Grades</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <h2>We Value Your Feedback</h2>
+        <p>Your feedback helps us improve the student portal and academic experience. Please take a few minutes to share your thoughts with us.</p>
+        
+        <form method="post">
+            <h3>Personal Information</h3>
+            
+            <label for="student-name">Full Name:</label>
+            <input type="text" id="student-name" name="student-name" required>
+            
+            <br><br>
+            
+            <label for="student-email">Email Add:</label>
+            <input type="email" id="student-email" name="student-email" required>
+            
+            <br><br>
+            
+            <label for="student-id">Student ID:</label>
+            <input type="text" id="student-id" name="student-id" required>
+            
+            <br><br>
+            
+            <h3>Feedback Category</h3>
+            <label for="feedback-type">Type of Feedback:</label>
+            <select id="feedback-type" name="feedback-type" required>
+                <option value="">-- Please select --</option>
+                <option value="portal">Student Portal</option>
+                <option value="courses">Course Content</option>
+                <option value="instructors">Instructors</option>
+                <option value="facilities">Facilities</option>
+                <option value="services">Student Services</option>
+                <option value="other">Other</option>
+            </select>
+            
+            <br><br>
+            
+            <h3>Rating</h3>
+            <p>How would you rate your overall experience?</p>
+            
+            <input type="radio" id="rating"  value="excellent">
+            <label for="excellent" name="rating" >Excellent</label>
+            <br>
+            
+            <input type="radio" id="good"  value="good">
+            <label for="good" name="rating" >Good</label>
+            <br>
+            
+            <input type="radio" id="average" value="average">
+            <label for="average" name="rating" >Average</label>
+            <br>
+            
+            <input type="radio" id="poor"  value="poor">
+            <label for="poor" name="rating" >Poor</label>
+            <br>
+            
+            <input type="radio" id="very-poor"  value="very-poor">
+            <label for="very-poor" name="rating" >Very Poor</label>
+            
+            <br><br>
+            
+            <h3>Areas for Improvement</h3>
+            <p>Which areas do you think need improvement? (Select all that apply)</p>
+            
+            <input type="checkbox" id="website-design" value="website-design">
+            <label for="website-design">Website Design</label>
+            <br>
+            
+            <input type="checkbox" id="course-materials" value="course-materials">
+            <label for="course-materials">Course Materials</label>
+            <br>
+            
+            <input type="checkbox" id="communication" value="communication">
+            <label for="communication">Communication</label>
+            <br>
+            
+            <input type="checkbox" id="grading-system" value="grading-system">
+            <label for="grading-system">Grading System</label>
+            <br>
+            
+            <input type="checkbox" id="technical-support" value="technical-support">
+            <label for="technical-support">Technical Support</label>
+            <br>
+            
+            <input type="checkbox" id="mobile-access" value="mobile-access">
+            <label for="mobile-access">Mobile Access</label>
+            
+            <br><br>
+            
+            <h3>Additional Comments</h3>
+            <label for="detailed-feedback">Please provide detailed feedback or suggestions:</label>
+            <br>
+            <textarea id="detailed-feedback" name="detailed-feedback" rows="6" cols="50" placeholder="Share your detailed thoughts, suggestions, or any specific issues you've encountered..."></textarea>
+            
+            <br><br>
+            
+            <h3>Privacy & Consent</h3>
+            <input type="checkbox" id="privacy-consent" name="privacy-consent" required>
+            <label for="privacy-consent">I consent to the collection and use of this information for improving student services</label>
+            
+            <br><br>
+            
+            <button type="submit">Submit Feedback</button>
+            <button type="reset">Clear Form</button>
+        </form>
+        
+        <br>
+        
+        <h3>Alternative Feedback Methods</h3>
+        <p>You can also provide feedback through these alternative methods:</p>
+        <ul>
+            <li>Email us directly at: <a href="mailto:feedback@university.edu">feedback@university.edu</a></li>
+            <li>Visit the Student Services Office in Building A, Room 105</li>
+            <li>Call our feedback hotline: (555) 123-4567</li>
+            <li>Drop a suggestion in the feedback box located in the main lobby</li>
+        </ul>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Student Portal. All rights reserved.</p>
+    </footer>
+</body>
+</html>
